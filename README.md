@@ -2,8 +2,6 @@
 
 An end-to-end machine learning application that predicts industrial equipment failure from real-time sensor telemetry, built with a **Random Forest** classifier and deployed as an interactive **Streamlit** dashboard.
 
-> **Live Demo:** [Insert Deployed App Link]
-
 ---
 
 ## Business Problem
