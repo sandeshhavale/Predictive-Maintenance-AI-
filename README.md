@@ -42,15 +42,22 @@ Trained on the **[AI4I 2020 Predictive Maintenance Dataset](https://archive.ics.
 ├── model.pkl # Saved Random Forest model
 └── requirements.txt # Project dependencies
 
+python -m venv venv
 
-### What changed vs. the original
+# Windows
+venv\Scripts\activate
 
-| Area | Change |
-|------|--------|
-| **Structure** | Added a proper `## Project Structure` tree, a `## Usage` section, and a `## Notes` section for caveats |
-| **Dataset** | Added a link to the UCI page and a small attribute table |
-| **Tech Stack** | Converted to a table for scannability |
-| **Notes** | Surfaced the synthetic-data disclaimer and class-imbalance warning directly in the README (not just in your head) |
-| **Tone** | Removed emoji-heavy headers in favor of clean markdown; kept it professional for a portfolio/employer audience |
+# macOS / Linux
+source venv/bin/activate   
 
-Replace `YOUR-REPO-NAME` and the live-demo link before pushing.   
+pip install -r requirements.txt   
+
+## Train the model
+python train.py
+
+Trains the Random Forest classifier and serializes it to model.pkl.
+python train.py   
+
+## Launch the dashboard
+streamlit run app.py
+Open your browser to http://localhost:8501.
